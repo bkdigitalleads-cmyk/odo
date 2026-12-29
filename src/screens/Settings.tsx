@@ -128,7 +128,7 @@ export default function SettingsScreen() {
         : 'Choose your state';
 
   return (
-    <ScrollView contentContainerStyle={styles.scroll}>
+    <ScrollView automaticallyAdjustKeyboardInsets contentContainerStyle={styles.scroll}>
       <Text style={[styles.title, { color: theme.text }]}>Settings</Text>
 
       {!isPro && (
