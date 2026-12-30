@@ -232,6 +232,7 @@ export default function DriveFormModal({ visible, driveId, onClose }: Props) {
   return (
     <Modal visible={visible} animationType="slide" onRequestClose={cancel}>
       <KeyboardAvoidingView
+        enabled={Platform.OS !== 'ios'}
         style={{ flex: 1, backgroundColor: theme.bg }}
         behavior={Platform.OS === 'ios' ? 'padding' : undefined}
       >
@@ -249,7 +250,7 @@ export default function DriveFormModal({ visible, driveId, onClose }: Props) {
           </Pressable>
         </View>
 
-        <ScrollView contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
+        <ScrollView automaticallyAdjustKeyboardInsets contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
           {!editing && (
             <Card theme={theme} style={{ ...styles.fieldCard, backgroundColor: theme.cardAlt }}>
               {timerStart == null ? (
@@ -409,6 +410,7 @@ export default function DriveFormModal({ visible, driveId, onClose }: Props) {
               placeholder="First time merging onto the highway. Smooth!"
               placeholderTextColor={theme.textFaint}
               multiline
+              scrollEnabled={false}
             />
           </Card>
 

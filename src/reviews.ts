@@ -27,7 +27,7 @@ const INSTALL_DAY_KEY = 'odo.installDay.v1';
 /** Set by "Not really" on the soft ask: Odo never asks for a rating again. */
 const DECLINED_KEY = 'odo.review.declined.v1';
 
-const SUPPORT_EMAIL = 'brianwkershner@gmail.com';
+const SUPPORT_EMAIL = 'bkdigitalleads@gmail.com';
 const SOFT_ASK_DRIVES = 3;
 
 let launchState: 'idle' | 'checking' | 'asked' = 'idle';
